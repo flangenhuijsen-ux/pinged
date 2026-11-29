@@ -71,3 +71,24 @@ Aanleiding: Nvidia-Short presteerde in de opening op 0,75 van vergelijkbare Shor
 4. Minstens 3 beeldwissels in de eerste 3 s.
 5. Het slot sluit aan op het begin (herhaald kijken).
 6. Meten: hookscore = engaged views ÷ views per Short (dashboard → Leerlus). Na 7 dagen vergelijken met de Shorts van vóór Hook v3.
+
+## Quest-structuur v1 (vastgelegd 29 nov 2026, beide kanalen)
+Aanleiding: YouTube test elke video los bij kleine groepen en schaalt alleen op als mensen klikken én blijven (Danny Why, "The Easiest Way To Get Monetized on YouTube", 645k views, okt 2026). Een video met één beloning aan het eind verliest kijkers onderweg. Daarom: meerdere kleine "quests" per video, de clou blijft het laatste en grootste antwoord.
+
+**Shorts van 60 s en langer (PINGED, ELAPSED, TikTok-versies)**
+1. **Hook v3 blijft:** eerste zin max 8 woorden en max 2,5 s, open vraag of tegenstrijdigheid, nooit een datumzin (de datum staat al op het scherm).
+2. **Ritme:** maximaal 12 s tussen twee beloningen. Een beloning is een nieuw getal, een nieuwe melding met gevolg, of het antwoord op een eerder gestelde vraag. Nieuwe notificatiekaarten tellen mee.
+3. **Minstens 4 gesproken beloningen vóór de clou**, elk scherper dan de vorige (escalatie: −11% → −17% → −$589B).
+4. **Open lus op 40–60 %:** één zin die een vraag openzet die pas aan het eind beantwoord wordt ("And the biggest number hasn't arrived yet." / "What it said, we'll get to."). Altijd waar, nooit een loze belofte.
+5. **Clou in het laatste 30 %** (onthulling + uitleg + eindkaart). Nooit in titel, cover of beschrijving (§3).
+6. **Lengte:** 60–75 s voor TikTok-beloning (min 1 min) en YouTube Shorts (max 3 min).
+
+**Lange video's**
+- **PINGED (8–12 min):** elk hoofdstuk is één quest: opent met een vraag in één zin, sluit met het antwoord + de vraag van het volgende hoofdstuk (brug). Elke 60–90 s een beloning. Op 40–60 % de grote vraag van de video.
+- **ELAPSED slaapvideo's (30–60 min):** zelfde opbouw maar rustig: per hoofdstuk één zachte nieuwsgierigheidsvraag ("Why did no one answer the rockets?"), geen cliffhanger-stress, geen harde geluidsklappen. Elke 2–3 min een nieuw detail of beeld.
+
+**Controle vóór elke render — verplicht:** `python3 engine/questcheck.py <naam>`. Leest de config (quests={regel: "P"/"L"/"C"/"PL"}) en de echte regeltijden en keurt af bij: datum-opener, hook > 8 woorden of > 2,5 s, < 4 beloningen, gat > 12 s, clou te vroeg, lengte < 60 s. Alleen bij RESULTAAT: GOED wordt er gerenderd.
+
+**Meten:** retentiecurve per Short (dashboard → Leerlus): dips mogen niet samenvallen met een stuk zonder beloning. Na 14 dagen vergelijken: Shorts met quest-structuur vs. zonder.
+
+**Stem TikTok-test (29 nov 2026):** de 2 verlengde Nvidia-versies gebruiken Bill (ook de slotzin, zelfde keten als ELAPSED: outro/vo_bill.wav). Of Bill de vaste PINGED-stem wordt, beslist Ferry.

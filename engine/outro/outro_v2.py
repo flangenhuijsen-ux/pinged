@@ -30,7 +30,7 @@ d.text((CW - 40, 34), "NOW", font=F("ibm-plex-mono-600.ttf", 44), fill=(255, 196
 d.text((214, 100), "New story tomorrow.", font=F("barlow-condensed-700.ttf", 84), fill=(255, 255, 255, 255))
 d.text((214, 192), "Follow to get pinged.", font=F("barlow-condensed-600.ttf", 68), fill=(255, 196, 90, 255))
 glow = Image.new("RGBA", (CW + 200, CH + 200), (0, 0, 0, 0)); ImageDraw.Draw(glow).rounded_rectangle([100, 100, CW + 100, CH + 100], 54, fill=(255, 196, 90, 120)); glow = glow.filter(ImageFilter.GaussianBlur(46))
-import os; _VO = "/home/claude/outro/vo_daniel.wav" if os.path.exists("/home/claude/outro/vo_daniel.wav") else "/home/claude/outro/vo.wav"; vo, vsr = sf.read(_VO); vo = sg.resample_poly(vo, SR, vsr); vo = vo / np.abs(vo).max() * 0.9
+import os; _VO = next(p_ for p_ in ("/home/claude/outro/vo_bill.wav", "/home/claude/outro/vo_daniel.wav", "/home/claude/outro/vo.wav") if os.path.exists(p_)); vo, vsr = sf.read(_VO); vo = sg.resample_poly(vo, SR, vsr); vo = vo / np.abs(vo).max() * 0.9
 LEN = 0.3 + len(vo) / SR + 0.5; n = int(LEN * FPS)
 Y1 = 1290
 p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "/home/claude/outro/o.mp4"], stdin=subprocess.PIPE)
