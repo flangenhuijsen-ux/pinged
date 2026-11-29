@@ -46,14 +46,15 @@ Elke nieuwe video volgt deze regels. Ze komen uit de data van de eerste Shorts:
 - **Slot met trailerstem (vanaf 27 nov):** elke ELAPSED-video eindigt met de verteller ("Follow, …"), dan 0,15 s stilte en een bioscoopklap (braam + subdrop, 432 Hz), waarna een zware, warme trailerstem zegt: "Elapsed. — Every second. — Is on the record." Stem: Kokoro am_onyx, snelheid 0,78, −2 halve tonen, warme EQ, compressie, lichte saturatie en hallgalm. Eindkaart toont ELAPSED met gloed en de slogan woord voor woord op de stem. Bestanden: engine/elapsed/slogan/.
 
 ## Stemmen (vanaf 27 nov 2026, via vidIQ voiceover, 28 credits per 1.000 tekens)
-- **PINGED:** Daniel — Steady Broadcaster (voiceId onwK4e9ZLuTAKqWW03F9). Hele vertelling.
+- **PINGED (vanaf 29 nov 2026, besluit Ferry: "stem Bill alles"):** Bill — Wise, Mature, Balanced (voiceId pqHfZKP75CvOlQylNhV4). Hele vertelling, Shorts, lange video's, TikTok én slotzin. Daniel (onwK4e9ZLuTAKqWW03F9) is gestopt; oude Daniel-video's blijven staan zoals ze zijn.
+- **Tempo Bill:** hooks max 2,5 s → liever een kortere hookzin laten genereren dan versnellen; versnellen max 1,12× (uitzondering hooks t/m 1,18×, altijd melden als 'gemeten, niet gehoord').
 - **ELAPSED:** Bill — Wise, Mature, Balanced (voiceId pqHfZKP75CvOlQylNhV4). Hele vertelling + vaste slogan-opname (engine/elapsed/slogan/bill.wav, hergebruiken, kost niets).
 - Genereren met scriptLines (één regel per zin) → regeltijden opslaan → Ferry downloadt de mp3 (vidIQ-servers zijn vanuit de werkomgeving niet bereikbaar) → knippen op de opgeslagen starttijden.
 
 ## Vaste slotzin — ALTIJD, in elke video (vastgelegd 27 nov 2026)
 Geen video gaat naar Ferry of online zonder het slot van zijn kanaal. Controle vóór elke oplevering: laatste 4 s bekijken én meten (de slotzin moet hoorbaar zijn).
-- **PINGED Shorts:** laatste 1,2 s gaan over in de PINGED-eindkaart ("New story tomorrow.") met Daniel: *"Follow, and get pinged tomorrow."* Automatisch via engine/outro/outro_v2.py (render_v2.sh roept hem aan; eindbestand = v2_final.mp4). Opname: outro/vo_daniel.wav — één keer gemaakt, altijd hergebruiken (0 credits).
-- **PINGED lange video's:** zelfde slotzin van Daniel + eindkaart in 16:9, na de laatste scène.
+- **PINGED Shorts:** laatste 1,2 s gaan over in de PINGED-eindkaart ("New story tomorrow.") met Bill: *"Follow, and get pinged tomorrow."* Automatisch via engine/outro/outro_v2.py (render_v2.sh roept hem aan; eindbestand = v2_final.mp4). Opname: outro/vo_bill.wav (ELAPSED-keten: EQ, zachte compressie, 10% galm; spraak 2,21 s) — één keer gemaakt, altijd hergebruiken (0 credits).
+- **PINGED lange video's:** zelfde slotzin van Bill + eindkaart in 16:9, na de laatste scène.
 - **ELAPSED Shorts en lange video's:** bioscoopklap + Bill: *"Elapsed. Every second… is on the record."* met de ELAPSED-eindkaart (engine/elapsed/slogan/endcard.py, opname bill.wav/tr5.wav, 0 credits).
 - Wie een video opnieuw maakt (nieuwe stem, nieuwe look), zet het slot er opnieuw achter — het slot hoort bij het eindbestand, niet bij een losse stap.
 

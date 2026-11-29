@@ -38,7 +38,7 @@ else:
     else: ok.append(f"Quests: {n_p} beloningen vóór de clou")
     if gaps and max(gaps) > 12.5: hard.append(f"Ritme: langste stuk zonder beloning {max(gaps):.1f} s (max 12 s, gesproken beloningen + nieuwe meldingen samen).")
     elif gaps: ok.append(f"Ritme: langste stuk zonder beloning {max(gaps):.1f} s (gemiddeld {sum(gaps) / len(gaps):.1f} s)")
-    loops = [VS[i] / DUR for i, t in Q.items() if "L" in t]
+    loops = [(VS[i] + vd[i]) / DUR for i, t in Q.items() if "L" in t]   # the loop sentence closes its line
     if not loops: soft.append("Open lus: geen open vraag tussen 40 en 60 % — overweeg er één ('the strangest part hasn't happened yet').")
     elif not any(.35 <= l <= .65 for l in loops): soft.append(f"Open lus staat op {', '.join(f'{l:.0%}' for l in loops)} (doel 40–60 %).")
     else: ok.append(f"Open lus op {', '.join(f'{l:.0%}' for l in loops)}")
