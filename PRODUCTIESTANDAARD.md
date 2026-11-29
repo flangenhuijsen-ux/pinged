@@ -92,4 +92,4 @@ Aanleiding: YouTube test elke video los bij kleine groepen en schaalt alleen op 
 
 **Meten:** retentiecurve per Short (dashboard → Leerlus): dips mogen niet samenvallen met een stuk zonder beloning. Na 14 dagen vergelijken: Shorts met quest-structuur vs. zonder.
 
-**Stem TikTok-test (29 nov 2026):** de 2 verlengde Nvidia-versies gebruiken Bill (ook de slotzin, zelfde keten als ELAPSED: outro/vo_bill.wav). Of Bill de vaste PINGED-stem wordt, beslist Ferry.
+**Stem TikTok-test (29 nov 2026):** de 2 verlengde Nvidia-versies gebruiken Bill (ook de slotzin). Ferry besloot dezelfde dag: Bill wordt de vaste PINGED-stem voor alles.
